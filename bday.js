@@ -87,7 +87,7 @@ if (playAudioButton && birthdayAudio) {
 
         birthdayAudio.currentTime = 0;
         birthdayAudio.play().catch(function() {
-            playAudioButton.disabled = false;
+            playAudioBut7ton.disabled = false;
             playAudioButton.textContent = "Audio unavailable";
         });
     });
